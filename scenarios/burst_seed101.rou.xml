@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="15.0"/>
+    <route id="NS_through" edges="n_t t_s"/>
+    <route id="NS_left" edges="n_t t_e"/>
+    <route id="NS_right" edges="n_t t_w"/>
+    <route id="SN_through" edges="s_t t_n"/>
+    <route id="SN_left" edges="s_t t_w"/>
+    <route id="SN_right" edges="s_t t_e"/>
+    <route id="EW_through" edges="e_t t_w"/>
+    <route id="EW_left" edges="e_t t_s"/>
+    <route id="EW_right" edges="e_t t_n"/>
+    <route id="WE_through" edges="w_t t_e"/>
+    <route id="WE_left" edges="w_t t_n"/>
+    <route id="WE_right" edges="w_t t_s"/>
+    <vehicle id="veh_0" type="car" route="NS_through" depart="1.39"/>
+    <vehicle id="veh_1" type="car" route="SN_right" depart="3.21"/>
+    <vehicle id="veh_2" type="car" route="WE_through" depart="8.44"/>
+    <vehicle id="veh_3" type="car" route="WE_right" depart="10.29"/>
+    <vehicle id="veh_4" type="car" route="SN_through" depart="28.01"/>
+    <vehicle id="veh_5" type="car" route="SN_through" depart="29.50"/>
+    <vehicle id="veh_6" type="car" route="SN_through" depart="32.10"/>
+    <vehicle id="veh_7" type="car" route="NS_through" depart="34.17"/>
+    <vehicle id="veh_8" type="car" route="NS_through" depart="37.11"/>
+    <vehicle id="veh_9" type="car" route="NS_through" depart="41.39"/>
+    <vehicle id="veh_10" type="car" route="SN_through" depart="42.74"/>
+    <vehicle id="veh_11" type="car" route="NS_through" depart="59.62"/>
+    <vehicle id="veh_12" type="car" route="NS_left" depart="72.76"/>
+    <vehicle id="veh_13" type="car" route="SN_through" depart="76.57"/>
+    <vehicle id="veh_14" type="car" route="WE_through" depart="84.64"/>
+    <vehicle id="veh_15" type="car" route="SN_right" depart="88.72"/>
+    <vehicle id="veh_16" type="car" route="NS_through" depart="93.25"/>
+    <vehicle id="veh_17" type="car" route="SN_through" depart="103.21"/>
+    <vehicle id="veh_18" type="car" route="EW_through" depart="104.55"/>
+    <vehicle id="veh_19" type="car" route="WE_through" depart="114.41"/>
+    <vehicle id="veh_20" type="car" route="EW_through" depart="118.38"/>
+    <vehicle id="veh_21" type="car" route="EW_through" depart="120.89"/>
+    <vehicle id="veh_22" type="car" route="SN_through" depart="124.84"/>
+    <vehicle id="veh_23" type="car" route="NS_through" depart="131.24"/>
+    <vehicle id="veh_24" type="car" route="SN_through" depart="132.57"/>
+    <vehicle id="veh_25" type="car" route="EW_through" depart="137.02"/>
+    <vehicle id="veh_26" type="car" route="NS_through" depart="138.56"/>
+    <vehicle id="veh_27" type="car" route="NS_right" depart="152.14"/>
+    <vehicle id="veh_28" type="car" route="WE_through" depart="155.11"/>
+    <vehicle id="veh_29" type="car" route="SN_left" depart="158.73"/>
+    <vehicle id="veh_30" type="car" route="NS_right" depart="180.39"/>
+    <vehicle id="veh_31" type="car" route="SN_right" depart="181.30"/>
+    <vehicle id="veh_32" type="car" route="EW_through" depart="190.73"/>
+    <vehicle id="veh_33" type="car" route="SN_right" depart="190.76"/>
+    <vehicle id="veh_34" type="car" route="EW_through" depart="194.86"/>
+    <vehicle id="veh_35" type="car" route="WE_right" depart="201.74"/>
+    <vehicle id="veh_36" type="car" route="EW_through" depart="203.69"/>
+    <vehicle id="veh_37" type="car" route="WE_through" depart="205.84"/>
+    <vehicle id="veh_38" type="car" route="EW_left" depart="209.34"/>
+    <vehicle id="veh_39" type="car" route="EW_left" depart="211.58"/>
+    <vehicle id="veh_40" type="car" route="EW_through" depart="214.61"/>
+    <vehicle id="veh_41" type="car" route="EW_through" depart="216.24"/>
+    <vehicle id="veh_42" type="car" route="EW_through" depart="218.90"/>
+    <vehicle id="veh_43" type="car" route="WE_through" depart="221.10"/>
+    <vehicle id="veh_44" type="car" route="WE_through" depart="222.45"/>
+    <vehicle id="veh_45" type="car" route="EW_through" depart="226.88"/>
+    <vehicle id="veh_46" type="car" route="WE_through" depart="228.62"/>
+    <vehicle id="veh_47" type="car" route="WE_through" depart="229.06"/>
+    <vehicle id="veh_48" type="car" route="SN_through" depart="231.26"/>
+    <vehicle id="veh_49" type="car" route="NS_left" depart="233.82"/>
+    <vehicle id="veh_50" type="car" route="EW_right" depart="235.76"/>
+    <vehicle id="veh_51" type="car" route="WE_through" depart="238.14"/>
+    <vehicle id="veh_52" type="car" route="WE_right" depart="241.73"/>
+    <vehicle id="veh_53" type="car" route="WE_through" depart="242.71"/>
+    <vehicle id="veh_54" type="car" route="WE_through" depart="245.58"/>
+    <vehicle id="veh_55" type="car" route="WE_through" depart="248.77"/>
+    <vehicle id="veh_56" type="car" route="WE_through" depart="249.27"/>
+    <vehicle id="veh_57" type="car" route="EW_through" depart="250.25"/>
+    <vehicle id="veh_58" type="car" route="SN_through" depart="254.77"/>
+    <vehicle id="veh_59" type="car" route="WE_through" depart="257.57"/>
+    <vehicle id="veh_60" type="car" route="EW_through" depart="260.48"/>
+    <vehicle id="veh_61" type="car" route="SN_right" depart="264.48"/>
+    <vehicle id="veh_62" type="car" route="EW_right" depart="267.77"/>
+    <vehicle id="veh_63" type="car" route="EW_right" depart="268.28"/>
+    <vehicle id="veh_64" type="car" route="EW_through" depart="269.25"/>
+    <vehicle id="veh_65" type="car" route="NS_right" depart="272.82"/>
+    <vehicle id="veh_66" type="car" route="EW_through" depart="273.60"/>
+    <vehicle id="veh_67" type="car" route="WE_right" depart="275.74"/>
+    <vehicle id="veh_68" type="car" route="WE_left" depart="277.58"/>
+    <vehicle id="veh_69" type="car" route="EW_right" depart="278.72"/>
+    <vehicle id="veh_70" type="car" route="WE_left" depart="282.81"/>
+    <vehicle id="veh_71" type="car" route="EW_through" depart="286.58"/>
+    <vehicle id="veh_72" type="car" route="WE_right" depart="293.84"/>
+    <vehicle id="veh_73" type="car" route="WE_through" depart="299.43"/>
+    <vehicle id="veh_74" type="car" route="EW_left" depart="301.89"/>
+    <vehicle id="veh_75" type="car" route="WE_through" depart="311.70"/>
+    <vehicle id="veh_76" type="car" route="EW_through" depart="312.48"/>
+    <vehicle id="veh_77" type="car" route="NS_through" depart="314.56"/>
+    <vehicle id="veh_78" type="car" route="NS_through" depart="315.61"/>
+    <vehicle id="veh_79" type="car" route="EW_left" depart="317.69"/>
+    <vehicle id="veh_80" type="car" route="SN_through" depart="323.78"/>
+    <vehicle id="veh_81" type="car" route="EW_left" depart="324.72"/>
+    <vehicle id="veh_82" type="car" route="EW_through" depart="326.40"/>
+    <vehicle id="veh_83" type="car" route="SN_through" depart="327.51"/>
+    <vehicle id="veh_84" type="car" route="WE_left" depart="327.69"/>
+    <vehicle id="veh_85" type="car" route="EW_through" depart="334.69"/>
+    <vehicle id="veh_86" type="car" route="WE_through" depart="335.73"/>
+    <vehicle id="veh_87" type="car" route="WE_right" depart="336.39"/>
+    <vehicle id="veh_88" type="car" route="WE_through" depart="339.46"/>
+    <vehicle id="veh_89" type="car" route="WE_through" depart="341.87"/>
+    <vehicle id="veh_90" type="car" route="EW_through" depart="342.77"/>
+    <vehicle id="veh_91" type="car" route="NS_through" depart="343.30"/>
+    <vehicle id="veh_92" type="car" route="EW_through" depart="352.24"/>
+    <vehicle id="veh_93" type="car" route="EW_through" depart="353.58"/>
+    <vehicle id="veh_94" type="car" route="EW_left" depart="355.79"/>
+    <vehicle id="veh_95" type="car" route="EW_through" depart="356.15"/>
+    <vehicle id="veh_96" type="car" route="EW_through" depart="357.47"/>
+    <vehicle id="veh_97" type="car" route="WE_through" depart="359.41"/>
+    <vehicle id="veh_98" type="car" route="SN_through" depart="362.46"/>
+    <vehicle id="veh_99" type="car" route="EW_through" depart="366.25"/>
+    <vehicle id="veh_100" type="car" route="SN_through" depart="368.62"/>
+    <vehicle id="veh_101" type="car" route="SN_through" depart="370.28"/>
+    <vehicle id="veh_102" type="car" route="EW_through" depart="371.76"/>
+    <vehicle id="veh_103" type="car" route="WE_through" depart="372.39"/>
+    <vehicle id="veh_104" type="car" route="EW_through" depart="375.45"/>
+    <vehicle id="veh_105" type="car" route="EW_left" depart="376.45"/>
+    <vehicle id="veh_106" type="car" route="SN_through" depart="378.28"/>
+    <vehicle id="veh_107" type="car" route="EW_through" depart="378.60"/>
+    <vehicle id="veh_108" type="car" route="WE_through" depart="381.05"/>
+    <vehicle id="veh_109" type="car" route="WE_through" depart="382.56"/>
+    <vehicle id="veh_110" type="car" route="WE_through" depart="384.37"/>
+    <vehicle id="veh_111" type="car" route="WE_through" depart="386.44"/>
+    <vehicle id="veh_112" type="car" route="EW_right" depart="393.74"/>
+    <vehicle id="veh_113" type="car" route="SN_through" depart="398.38"/>
+    <vehicle id="veh_114" type="car" route="SN_through" depart="400.25"/>
+    <vehicle id="veh_115" type="car" route="WE_through" depart="402.23"/>
+    <vehicle id="veh_116" type="car" route="EW_through" depart="404.84"/>
+    <vehicle id="veh_117" type="car" route="EW_left" depart="405.22"/>
+    <vehicle id="veh_118" type="car" route="WE_through" depart="406.50"/>
+    <vehicle id="veh_119" type="car" route="EW_through" depart="408.59"/>
+    <vehicle id="veh_120" type="car" route="WE_right" depart="409.32"/>
+    <vehicle id="veh_121" type="car" route="EW_left" depart="412.13"/>
+    <vehicle id="veh_122" type="car" route="EW_through" depart="413.12"/>
+    <vehicle id="veh_123" type="car" route="WE_through" depart="414.13"/>
+    <vehicle id="veh_124" type="car" route="EW_through" depart="416.38"/>
+    <vehicle id="veh_125" type="car" route="EW_right" depart="418.10"/>
+    <vehicle id="veh_126" type="car" route="SN_through" depart="425.44"/>
+    <vehicle id="veh_127" type="car" route="NS_through" depart="427.83"/>
+    <vehicle id="veh_128" type="car" route="NS_through" depart="434.15"/>
+    <vehicle id="veh_129" type="car" route="NS_through" depart="437.38"/>
+    <vehicle id="veh_130" type="car" route="NS_through" depart="442.32"/>
+    <vehicle id="veh_131" type="car" route="EW_through" depart="444.42"/>
+    <vehicle id="veh_132" type="car" route="NS_through" depart="444.80"/>
+    <vehicle id="veh_133" type="car" route="SN_left" depart="449.01"/>
+    <vehicle id="veh_134" type="car" route="NS_through" depart="476.07"/>
+    <vehicle id="veh_135" type="car" route="SN_through" depart="478.72"/>
+    <vehicle id="veh_136" type="car" route="SN_through" depart="479.45"/>
+    <vehicle id="veh_137" type="car" route="WE_through" depart="484.31"/>
+    <vehicle id="veh_138" type="car" route="SN_through" depart="489.30"/>
+    <vehicle id="veh_139" type="car" route="NS_right" depart="492.68"/>
+    <vehicle id="veh_140" type="car" route="SN_through" depart="497.50"/>
+    <vehicle id="veh_141" type="car" route="EW_through" depart="501.32"/>
+    <vehicle id="veh_142" type="car" route="EW_right" depart="504.05"/>
+    <vehicle id="veh_143" type="car" route="NS_through" depart="504.35"/>
+    <vehicle id="veh_144" type="car" route="SN_left" depart="505.87"/>
+    <vehicle id="veh_145" type="car" route="WE_right" depart="517.41"/>
+    <vehicle id="veh_146" type="car" route="EW_through" depart="532.27"/>
+    <vehicle id="veh_147" type="car" route="SN_left" depart="552.86"/>
+    <vehicle id="veh_148" type="car" route="SN_through" depart="558.43"/>
+    <vehicle id="veh_149" type="car" route="NS_through" depart="559.67"/>
+    <vehicle id="veh_150" type="car" route="NS_through" depart="562.32"/>
+    <vehicle id="veh_151" type="car" route="SN_through" depart="566.25"/>
+    <vehicle id="veh_152" type="car" route="EW_through" depart="566.34"/>
+    <vehicle id="veh_153" type="car" route="EW_through" depart="568.78"/>
+    <vehicle id="veh_154" type="car" route="SN_through" depart="571.36"/>
+    <vehicle id="veh_155" type="car" route="NS_through" depart="584.65"/>
+    <vehicle id="veh_156" type="car" route="NS_through" depart="595.69"/>
+</routes>

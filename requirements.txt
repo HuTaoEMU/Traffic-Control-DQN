@@ -1,0 +1,6 @@
+numpy
+pytest
+stable-baselines3
+pandas
+matplotlib
+sumo-rl
